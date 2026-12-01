@@ -1,0 +1,158 @@
+{
+ "bel": {
+  "language": "Belarusian",
+  "prior": 1.0
+ },
+ "bul": {
+  "language": "Bulgarian",
+  "prior": 1.0
+ },
+ "cat": {
+  "language": "Catalan",
+  "prior": 1.0
+ },
+ "ces": {
+  "language": "Czech",
+  "prior": 1.0
+ },
+ "cym": {
+  "language": "Welsh",
+  "prior": 1.0
+ },
+ "dan": {
+  "language": "Danish",
+  "prior": 1.0
+ },
+ "deu": {
+  "language": "German",
+  "prior": 1.0
+ },
+ "ell": {
+  "language": "Greek",
+  "prior": 1.0
+ },
+ "eng": {
+  "language": "English",
+  "prior": 4.0
+ },
+ "est": {
+  "language": "Estonian",
+  "prior": 1.0
+ },
+ "eus": {
+  "language": "Basque",
+  "prior": 1.0
+ },
+ "fin": {
+  "language": "Finnish",
+  "prior": 1.0
+ },
+ "fra": {
+  "language": "French",
+  "prior": 1.0
+ },
+ "gle": {
+  "language": "Irish",
+  "prior": 1.0
+ },
+ "hbs_Latn": {
+  "language": "Bosnian, Croatian, Serbian (Latin)",
+  "prior": 1.0
+ },
+ "hun": {
+  "language": "Hungarian",
+  "prior": 1.0
+ },
+ "hye": {
+  "language": "Armenian",
+  "prior": 1.0
+ },
+ "isl": {
+  "language": "Icelandic",
+  "prior": 1.0
+ },
+ "ita": {
+  "language": "Italian",
+  "prior": 1.0
+ },
+ "kat": {
+  "language": "Georgian",
+  "prior": 1.0
+ },
+ "lav": {
+  "language": "Latvian",
+  "prior": 1.0
+ },
+ "lit": {
+  "language": "Lithuanian",
+  "prior": 1.0
+ },
+ "mkd": {
+  "language": "Macedonian",
+  "prior": 1.0
+ },
+ "mlt": {
+  "language": "Maltese",
+  "prior": 1.0
+ },
+ "nld": {
+  "language": "Dutch",
+  "prior": 1.0
+ },
+ "nno": {
+  "language": "Norwegian Nynorsk",
+  "prior": 1.0
+ },
+ "nob": {
+  "language": "Norwegian Bokmål",
+  "prior": 1.0
+ },
+ "pol": {
+  "language": "Polish",
+  "prior": 1.0
+ },
+ "por": {
+  "language": "Portuguese",
+  "prior": 1.0
+ },
+ "ron": {
+  "language": "Romanian",
+  "prior": 1.0
+ },
+ "rus": {
+  "language": "Russian",
+  "prior": 0.5
+ },
+ "slk": {
+  "language": "Slovak",
+  "prior": 1.0
+ },
+ "slv": {
+  "language": "Slovenian",
+  "prior": 1.0
+ },
+ "spa": {
+  "language": "Spanish",
+  "prior": 1.0
+ },
+ "sqi": {
+  "language": "Albanian",
+  "prior": 1.0
+ },
+ "srp_Cyrl": {
+  "language": "Serbian (Cyrillic)",
+  "prior": 1.0
+ },
+ "swe": {
+  "language": "Swedish",
+  "prior": 1.0
+ },
+ "tur": {
+  "language": "Turkish",
+  "prior": 1.0
+ },
+ "ukr": {
+  "language": "Ukrainian",
+  "prior": 1.0
+ }
+}
