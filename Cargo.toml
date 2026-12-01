@@ -1,0 +1,15 @@
+[package]
+name = "astraencode"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Short text to bits and back: an arithmetic coder driven by built-in language and link models."
+repository = "https://github.com/gorilskij/astraencode"
+
+[dependencies]
+# The coder of SPEC.md, section "Coder"; pinned, checked against the test vectors.
+arithmetic-coding = "=0.5.0"
+bitstream-io = "4"
+
+[profile.release]
+debug = "line-tables-only"
